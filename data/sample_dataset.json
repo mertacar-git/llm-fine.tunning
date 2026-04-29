@@ -1,0 +1,12 @@
+[
+  {
+    "instruction": "Faiz artırımı enflasyonu neden düşürebilir?",
+    "input": "",
+    "output": "Faiz artışı kredi maliyetini yükseltir, talebi ve harcamayı yavaşlatabilir. Talep baskısı azalınca fiyat artışları da zamanla düşebilir."
+  },
+  {
+    "instruction": "Python'da liste ile tuple farkı nedir?",
+    "input": "",
+    "output": "Liste değiştirilebilir (mutable), tuple ise değiştirilemez (immutable). Tuple genellikle sabit veri için ve hafif performans avantajı için tercih edilir."
+  }
+]
