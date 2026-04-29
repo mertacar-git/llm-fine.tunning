@@ -1,0 +1,17 @@
+[
+  {
+    "instruction": "BIST 100 endeksi düştüğünde yatırımcı neye bakmalı?",
+    "input": "Yatırımcı orta risk profiline sahip.",
+    "output": "Önce düşüşün nedeni analiz edilmelidir: makro veri, şirket karlılığı, jeopolitik risk. Portföyde sektör dağılımı, nakit oranı ve stop-loss seviyesi gözden geçirilmelidir. Tek varlığa yoğunlaşmak yerine kademeli alım ve risk yönetimi tercih edilmelidir."
+  },
+  {
+    "instruction": "Enflasyon yüksekken tasarruf için temel strateji öner.",
+    "input": "",
+    "output": "Gerçek getiriyi korumaya odaklan: kısa/orta vadeli plan yap, acil durum fonu oluştur, borç maliyetini kontrol et ve risk toleransına uygun çeşitlendirilmiş varlık dağılımı uygula."
+  },
+  {
+    "instruction": "Kredi faizleri artarsa işletme sermayesi nasıl etkilenir?",
+    "input": "KOBİ üretim firması senaryosu",
+    "output": "Finansman maliyeti yükselir ve nakit döngüsü baskılanır. Stok devir hızı artırılmalı, tahsilat süreleri kısaltılmalı, mümkünse sabit faizli finansman ve maliyet optimizasyonu seçenekleri değerlendirilmelidir."
+  }
+]

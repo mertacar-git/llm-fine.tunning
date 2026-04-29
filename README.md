@@ -16,9 +16,11 @@ Temel hedef:
 ├─ prepare_data.py           # JSON verisini SFT JSONL formatına çevirir
 ├─ train.py                  # LoRA fine-tuning scripti
 ├─ infer.py                  # LoRA veya AirLLM ile inference
+├─ run_train.ps1             # Windows için tek komut eğitim akışı
 ├─ requirements.txt          # Python bağımlılıkları
 ├─ data/
 │  └─ sample_dataset.json    # Örnek eğitim datası
+│  └─ finance_dataset_template.json # Finans odaklı gerçekçi şablon
 └─ llm_finetune.md           # Proje brief'i
 ```
 
@@ -91,6 +93,12 @@ Sistem iki formatı kabul eder:
 python prepare_data.py --input data/sample_dataset.json --output data/train.jsonl
 ```
 
+Gerçekçi finans şablonu ile başlamak için:
+
+```bash
+python prepare_data.py --input data/finance_dataset_template.json --output data/train.jsonl
+```
+
 ### 2) Eğitimi başlat
 
 ```bash
@@ -104,6 +112,26 @@ Script içinde:
 - Cosine scheduler
 
 çıktı olarak adapter ağırlıkları `outputs/lora-qwen2-1.5b` altına kaydedilir.
+
+### Windows Tek Komut Akış (PowerShell)
+
+Sırasıyla:
+- `.venv` aktivasyonu
+- bağımlılık kurulumu
+- dataset hazırlama
+- training
+
+işlemlerini otomatik yapmak için:
+
+```bash
+powershell -ExecutionPolicy Bypass -File .\run_train.ps1
+```
+
+Özel parametre örneği:
+
+```bash
+powershell -ExecutionPolicy Bypass -File .\run_train.ps1 -InputJson data/finance_dataset_template.json -Epochs 3 -OutputDir outputs/lora-qwen2-1.5b-finance
+```
 
 ## Inference
 
